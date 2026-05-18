@@ -1,5 +1,16 @@
-# Vue 3 + TypeScript + Vite
+# Demo Apimock & Devindex
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+För presentation utav `@forsakringskassan/apimock-express` samt `@forsakringskassan/devindex-menu`
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+Menyn genereras upp här:
+* [./src/main.ts](src/main.ts#L8)
+
+Mockarna defineras här:
+* [./vite-config.ts](vite.config.ts#L10)
+
+
+## Uppstart av applikation
+```bash
+$ npm install
+$ npm run dev
+```
